@@ -141,3 +141,4 @@ npm run link-doctor -- --uid <user-uid> --doctorId doc-1
 | `npm run link-doctor` | Link a DOCTOR account to a doctor record |
 | `npm run smoke` | Local end-to-end check against any Postgres |
 | `npm run migrate:supabase` | Migrate a SQLite database into Supabase |
+---
